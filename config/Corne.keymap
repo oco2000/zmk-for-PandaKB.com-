@@ -137,6 +137,25 @@
             flavor = "tap-preferred";
             bindings = <&kp>, <&kp>;
         };
+
+        // Hold-tap whose hold is a one-shot press+release of the keycode, so
+        // nothing stays down and the OS cannot auto-repeat it. Usage: &mto HOLD TAP.
+        mto: mt_oneshot {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
+            bindings = <&m_once>, <&kp>;
+        };
+    };
+
+    macros {
+        m_once: m_once {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            bindings = <&macro_tap &kp MACRO_PLACEHOLDER>;
+        };
     };
 
     keymap {
@@ -150,10 +169,10 @@
             //                    | GUI | LWR | ENT |   | SPC | RSE  | ALT |
 
             bindings = <
-&mt LC(TAB) TAB &kp Q        &mt LC(W) W       &kp E                &mt F5 R            &kp T        &kp Y          &kp U           &kp I       &mt LBKT O   &mt RBKT P           &kp BSPC
-&hm LSHFT CAPS  &hm LCTRL A  &hm LSHFT S       &hm LGUI D           &hm LALT F          &kp G        &kp H          &hm RALT J      &hm RGUI K  &hm RSHFT L  &hm RCTRL SEMI  &kp SQT
-&hm LCTRL ESC   &mt LC(Z) Z  &mt LS(DELETE) X  &mt LC(INSERT) C     &mt LS(INSERT)  V   &kp B        &kp N          &kp M           &kp COMMA   &kp DOT      &kp FSLH        &kp ESC
-                                               &kp LGUI             &mo NAV             &lt NUM RET  &lt FUN SPACE  &lt SYM DELETE  &kp RALT
+&mto LC(TAB) TAB  &kp Q         &mto LC(W) W       &kp E                 &mto F5 R            &kp T        &kp Y          &kp U           &kp I       &mt LBKT O   &mt RBKT P      &kp BSPC
+&hm LSHFT CAPS    &hm LCTRL A   &hm LSHFT S        &hm LGUI D            &hm LALT F           &kp G        &kp H          &hm RALT J      &hm RGUI K  &hm RSHFT L  &hm RCTRL SEMI  &kp SQT
+&hm LCTRL ESC     &mto LC(Z) Z  &mto LS(DELETE) X  &mto LC(INSERT) C     &mto LS(INSERT)  V   &kp B        &kp N          &kp M           &kp COMMA   &kp DOT      &kp FSLH        &kp ESC
+                                                   &kp LGUI              &mo NAV              &lt NUM RET  &lt FUN SPACE  &lt SYM DELETE  &kp RALT
             >;
 
             display-name = "MAIN";

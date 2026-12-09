@@ -130,7 +130,7 @@ path.combo {
 <g transform="translate(28, 87)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">TAB</text>
-<text x="0" y="24" class="key hold">Ctl+TAB</text>
+<text x="0" y="24" class="key hold">LC(TAB)</text>
 </g>
 <g transform="translate(84, 87)" class="key keypos-1">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -139,7 +139,7 @@ path.combo {
 <g transform="translate(140, 48)" class="key keypos-2">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">W</text>
-<text x="0" y="24" class="key hold">Ctl+W</text>
+<text x="0" y="24" class="key hold">LC(W)</text>
 </g>
 <g transform="translate(196, 28)" class="key keypos-3">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -245,22 +245,22 @@ path.combo {
 <g transform="translate(84, 199)" class="key keypos-25">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
-<text x="0" y="24" class="key hold">Ctl+Z</text>
+<text x="0" y="24" class="key hold">LC(Z)</text>
 </g>
 <g transform="translate(140, 160)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">X</text>
-<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">Sft+DELETE</tspan></text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">LS(DELETE)</tspan></text>
 </g>
 <g transform="translate(196, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">C</text>
-<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">Ctl+INSERT</tspan></text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">LC(INSERT)</tspan></text>
 </g>
 <g transform="translate(252, 157)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">V</text>
-<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">Sft+INSERT</tspan></text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 70%">LS(INSERT)</tspan></text>
 </g>
 <g transform="translate(308, 165)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -994,9 +994,11 @@ path.combo {
 <tspan x="0" dy="-0.6em" style="font-size: 88%">&amp;prgb</tspan><tspan x="0" dy="1.2em" style="font-size: 88%">PRGB_BRI</tspan>
 </text>
 </g>
-<g transform="translate(252, 157)" class="key trans keypos-28">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(252, 157)" class="key keypos-28">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;prgb</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">PRGB_UG_TOG</tspan>
+</text>
 </g>
 <g transform="translate(308, 165)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
